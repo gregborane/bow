@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bow-chromatography"
+version = "0.1.0"
+description = "BOW chromatography column simulation and optimization"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy", "matplotlib", "numba"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["bow", "bow.*"]
+namespaces = false
