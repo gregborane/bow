@@ -119,4 +119,3 @@ requires `Nz >= 7`.
 | Custom save location for ouputs           |      Y      |   N    |
 | Use fail safe location for ouputs         |      Y      |   N    |
 | Custom format for output image            |      N      |   N    |
-# bow
